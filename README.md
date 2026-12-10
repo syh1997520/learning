@@ -1792,7 +1792,7 @@ openshift可以访问的url有两种，public的internal的，internal的携带�
    服务端启动类注解@enableEurekaServer  ,注册端加@enableEurekaClient注解<br/>
    最好使用eureka集群，集群server之间相互注册, client里任写一个server就行<br/>
    服务发现： 可以发现服务的信息（端口，ip等等）<br/>
-   保护模式： eurake属于ap类（高可用），不会自动清除微服务。短时间内大部分客户端丢失时，会进入保护模式。（好死不如赖活着）。默认开启，可以在配置文件关闭<br/>
+   保护模式： eurake属于ap类（高可用），不会自动清除微服务。短时间内大部分客户端丢失时，会进入保护模式。就是大量丢失时，会认为是自己网络的问题，因此不会断开连接（好死不如赖活着）。默认开启，可以在配置文件关闭<br/>
    #### zookeeper
    直接在客户端指明spring cloud里面的zk地址即可，不需要新的模块启动zk服务端
    ### 服务调用
