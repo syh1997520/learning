@@ -405,6 +405,7 @@ ForkJoinPool 采用“分治法”（Split-and-Conquer）。如果你的 stream 
    writeObject readObject来实现手动的存储与读取<br /> 
    transient声明的对象不主动序列化<br />
    序列化会自动继承<br />
+   即使是static属性，也会去重新创建。
    ### JVM
 #### JIT编译器
 ###### 为什么不使用aot(静态编译)
