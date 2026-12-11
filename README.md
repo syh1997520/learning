@@ -1719,6 +1719,7 @@ openshift可以访问的url有两种，public的internal的，internal的携带�
    #### 注意
    aop只能切bean,自己new的不能代理<br/>
    Spring AOP 是 基于代理对象工作的，不会在内部方法调用中生效。即不能对于 子类内部调用父类方法的父类方法加切点<br/>
+   spring的jdk代理，原理是反射，每次调用Method.invoke.而cglib是直接生成目标class文件，因此效率高，但是打包慢
    ### controller
    controller的参数，如果是对象的话，要保证相关属性都定义了，没定义的属性是接收不到传参的
    ### bean扫描
